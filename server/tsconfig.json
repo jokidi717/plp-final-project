@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",           // JS version output
+    "module": "CommonJS",         // Node 18 compatible
+    "moduleResolution": "node",
+    "outDir": "dist",
+    "rootDir": "src",
+    "strict": true,
+    "esModuleInterop": true,      // allows `import express from "express"`
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "sourceMap": true
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}
